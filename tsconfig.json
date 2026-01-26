@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "lib": [
+      "ESNext",
+      "DOM"
+    ],
+    "baseUrl": ".",
+    "rootDir": "./",
+    "outDir": "./build",
+    "resolveJsonModule": true,
+    "preserveConstEnums": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ESNext",
+    "types": [
+      "@types/node",
+      "./.sst/platform/config.d.ts",
+      "./sst-env.d.ts"
+    ],
+    "paths": {
+      "@/infra/*": [
+        "./infra/*"
+      ],
+    }
+  },
+  "exclude": [
+    "build",
+    "node_modules",
+    "eslint.config.mts"
+  ]
+}

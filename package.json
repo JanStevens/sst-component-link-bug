@@ -1,0 +1,32 @@
+{
+  "name": "sst-debug-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "ISC",
+  "engines": {
+    "node": ">= 22.17"
+  },
+  "scripts": {
+    "deploy:staging": "sst deploy --stage staging",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.974.0",
+    "@aws-sdk/client-ses": "^3.974.0",
+    "@aws-sdk/client-sns": "^3.974.0",
+    "@aws-sdk/client-translate": "^3.974.0",
+    "@aws-sdk/lib-storage": "^3.974.0",
+    "@aws-sdk/s3-request-presigner": "^3.974.0"
+  },
+  "devDependencies": {
+    "@pulumi/aws": "6.83.2",
+    "@pulumi/github": "^6.11.0",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "typescript": "5.9.3",
+    "hono": "4.11.5",
+    "svgo": "4.0.0"
+  }
+}
